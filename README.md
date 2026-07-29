@@ -89,14 +89,17 @@ Tested content, navigation, layout, and responsive behavior before delivering a 
 
 ## Product Preview
 
-Add screenshots of:
+### Homepage and Brand Experience
 
-- Homepage
-- Investment thesis
-- Portfolio
-- Team
-- Founder resources
-- Mobile view
+The homepage establishes a premium, founder-focused visual identity while communicating the firm's geographic reach and early-stage investment focus.
+
+![Chicago Early Growth Ventures homepage](assets/homepage.png)
+
+### Searchable Portfolio Experience
+
+The portfolio interface enables users to browse more than 100 investments, distinguish between active companies and exits, and search for specific companies.
+
+![Chicago Early Growth Ventures portfolio](assets/portfolio.png)
 
 ## Tools
 
